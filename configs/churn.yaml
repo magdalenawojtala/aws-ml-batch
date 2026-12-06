@@ -1,0 +1,6 @@
+schema_version: 1
+model_name: churn
+seed: 42
+test_fraction: 0.25
+min_roc_auc: 0.65
+decision_threshold: 0.5
