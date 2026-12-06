@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!pyproject.toml
+!requirements-lock.txt
+!src/
+!src/**
+!configs/
+!configs/**
+**/__pycache__/

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aws-ml-batch-lab"
+version = "0.1.0"
+description = "Reproducible batch ML learning lab; not a compliance certification"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.2.6", "pandas==2.2.3", "scikit-learn==1.6.1", "scipy==1.15.3", "pyarrow==19.0.1", "PyYAML==6.0.2", "boto3>=1.35,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "aws-cdk-lib>=2.200,<3", "constructs>=10,<11"]
+
+[project.scripts]
+batch-ml = "batch_ml.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
