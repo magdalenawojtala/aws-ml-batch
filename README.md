@@ -59,3 +59,7 @@ Linux/macOS: zamień `.venv\Scripts\python.exe` na `.venv/bin/python`.
 - [Historia wcześniejszego SaleScore](docs/history/salescore-spec-v2.md).
 
 Ten etap nie zawiera Glue, Managed MLflow, harmonogramów, powiadomień SNS, autoryzacji lokalnych reviewerów ani kompletnej dokumentacji zgodności. AWS adapter jest testowany offline; działanie na prawdziwym koncie wymaga osobnego wdrożenia i weryfikacji. Syntetyczny AUC nie mierzy jakości na realnych klientach. Losowy holdout zastąpimy walidacją czasową przy danych historycznych.
+
+## Planowany kolejny etap
+
+[Założenia dotyczące Iceberga, Ossie, Dockera i Evidently](docs/planned-lakehouse-ml.md) obejmują historyczne cechy, wykonywalne definicje, przenośne kontenery i monitoring batch. Dokument opisuje plan rozwoju tego repozytorium.

@@ -16,3 +16,14 @@ Baseline status: educational, synthetic-only, **not assessed for AI Act complian
 | Compliance evidence | Which obligations apply and how do we demonstrate them? | Requirement -> applicability -> control -> owner -> test -> evidence matrix | Not assessed |
 
 For each new lesson, create a feature spec with the intended behavior, measurable acceptance criteria and an explicit before/after comparison. Add legal references with version/date when studying the obligation. Do not equate passing a technical test with legal conformity.
+
+## Agreed next-stage assumptions (2026-12-07)
+
+See [Iceberg, Ossie, Docker and Evidently](planned-lakehouse-ml.md) for scope, boundaries and acceptance scenarios.
+
+| Milestone | Deliverable | Status |
+|---|---|---|
+| Docker portability | Same immutable image digest locally and in Batch; model artifacts pinned separately; parity and rollback checks | Baseline Dockerfile exists; portability verification planned |
+| Historical feature engineering | Iceberg/S3/Glue Catalog + Athena, point-in-time inputs and immutable Parquet exports | Planned; not deployed |
+| Ossie execution | Validated definition subset translated by an adapter; definition copies/hashes in run manifests | Planned; adapter not implemented |
+| Evidently monitoring | Versioned batch reports, compatible reference data, delayed-label evaluation and response rules | Planned; not implemented |
